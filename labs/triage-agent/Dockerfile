@@ -1,6 +1,6 @@
 # Servidor compatível com AgentCore, em modo simulação por padrão. Não tem autenticação:
 # publique só em localhost (docker run -p 127.0.0.1:8080:8080). Bedrock exige opt-in.
-FROM python:3.12-slim
+FROM python:3.15-slim
 WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
