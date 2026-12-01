@@ -1,2 +1,2 @@
 strands-agents==1.63.0
-bedrock-agentcore==1.25.2
+bedrock-agentcore==1.28.0
